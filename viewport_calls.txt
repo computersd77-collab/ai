@@ -1,0 +1,702 @@
+3327877- 1a0e4d8: 1f013d01     	fmadd	s1, s8, s1, s15
+3327878- 1a0e4dc: 1f002c21     	fmadd	s1, s1, s0, s11
+3327879- 1a0e4e0: 1f002920     	fmadd	s0, s9, s0, s10
+3327880- 1a0e4e4: 940002a4     	bl	0x1a0ef74 <std::__ndk1::vector<unsigned char, std::__ndk1::allocator<unsigned char>>::vector<std::__ndk1::istreambuf_iterator<char, std::__ndk1::char_traits<char>>, 0>(std::__ndk1::istreambuf_iterator<char, std::__ndk1::char_traits<char>>, std::__ndk1::istreambuf_iterator<char, std::__ndk1::char_traits<char>>)+0x298>
+3327881- 1a0e4e8: 394243e8     	ldrb	w8, [sp, #0x90]
+3327882- 1a0e4ec: 36000068     	tbz	w8, #0x0, 0x1a0e4f8 <PcKeyboardOverlayDraw(int, int)+0x48c>
+3327883- 1a0e4f0: f94053e0     	ldr	x0, [sp, #0xa0]
+3327884- 1a0e4f4: 9409a38b     	bl	0x1c77320 <_ZdlPv@plt>
+3327885- 1a0e4f8: 5291a800     	mov	w0, #0x8d40             // =36160
+3327886- 1a0e4fc: 2a1f03e1     	mov	w1, wzr
+3327887- 1a0e500: 940ab7f0     	bl	0x1cbc4c0 <glBindFramebuffer@plt>
+3327888- 1a0e504: 2a1f03e0     	mov	w0, wzr
+3327889- 1a0e508: 2a1f03e1     	mov	w1, wzr
+3327890- 1a0e50c: 2a1403e2     	mov	w2, w20
+3327891- 1a0e510: 2a1303e3     	mov	w3, w19
+3327892: 1a0e514: 940ab7ef     	bl	0x1cbc4d0 <glViewport@plt>
+3327893- 1a0e518: 52816e20     	mov	w0, #0xb71              // =2929
+3327894- 1a0e51c: 940ab7f1     	bl	0x1cbc4e0 <glDisable@plt>
+3327895- 1a0e520: 52817200     	mov	w0, #0xb90              // =2960
+3327896- 1a0e524: 940ab7ef     	bl	0x1cbc4e0 <glDisable@plt>
+3327897- 1a0e528: 52818220     	mov	w0, #0xc11              // =3089
+3327898- 1a0e52c: 940ab7ed     	bl	0x1cbc4e0 <glDisable@plt>
+3327899- 1a0e530: 52816880     	mov	w0, #0xb44              // =2884
+3327900- 1a0e534: 940ab7eb     	bl	0x1cbc4e0 <glDisable@plt>
+3327901- 1a0e538: 52800020     	mov	w0, #0x1                // =1
+3327902- 1a0e53c: 52800021     	mov	w1, #0x1                // =1
+3327903- 1a0e540: 52800022     	mov	w2, #0x1                // =1
+3327904- 1a0e544: 52800023     	mov	w3, #0x1                // =1
+3327905- 1a0e548: 940ab7ea     	bl	0x1cbc4f0 <glColorMask@plt>
+3327906- 1a0e54c: 52817c40     	mov	w0, #0xbe2              // =3042
+3327907- 1a0e550: 940ab7ec     	bl	0x1cbc500 <glEnable@plt>
+3327908- 1a0e554: 52806040     	mov	w0, #0x302              // =770
+3327909- 1a0e558: 52806061     	mov	w1, #0x303              // =771
+3327910- 1a0e55c: 52800022     	mov	w2, #0x1                // =1
+3327911- 1a0e560: 52806063     	mov	w3, #0x303              // =771
+3327912- 1a0e564: 940ab7eb     	bl	0x1cbc510 <glBlendFuncSeparate@plt>
+--
+3377726- 1a3e7fc: b95bc688     	ldr	w8, [x20, #0x1bc4]
+3377727- 1a3e800: 6b15011f     	cmp	w8, w21
+3377728- 1a3e804: 54000121     	b.ne	0x1a3e828 <Renderer::Device::SetViewport(int, int, int, int)+0x6c>
+3377729- 1a3e808: b95bca88     	ldr	w8, [x20, #0x1bc8]
+3377730- 1a3e80c: 6b13011f     	cmp	w8, w19
+3377731- 1a3e810: 540000c1     	b.ne	0x1a3e828 <Renderer::Device::SetViewport(int, int, int, int)+0x6c>
+3377732- 1a3e814: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+3377733- 1a3e818: a94257f6     	ldp	x22, x21, [sp, #0x20]
+3377734- 1a3e81c: f9400bf7     	ldr	x23, [sp, #0x10]
+3377735- 1a3e820: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+3377736- 1a3e824: d65f03c0     	ret
+3377737- 1a3e828: 2a1703e0     	mov	w0, w23
+3377738- 1a3e82c: 2a1603e1     	mov	w1, w22
+3377739- 1a3e830: 2a1503e2     	mov	w2, w21
+3377740- 1a3e834: 2a1303e3     	mov	w3, w19
+3377741: 1a3e838: 9409f726     	bl	0x1cbc4d0 <glViewport@plt>
+3377742- 1a3e83c: b91bbe97     	str	w23, [x20, #0x1bbc]
+3377743- 1a3e840: b91bc296     	str	w22, [x20, #0x1bc0]
+3377744- 1a3e844: b91bc695     	str	w21, [x20, #0x1bc4]
+3377745- 1a3e848: b91bca93     	str	w19, [x20, #0x1bc8]
+3377746- 1a3e84c: a9434ff4     	ldp	x20, x19, [sp, #0x30]
+3377747- 1a3e850: a94257f6     	ldp	x22, x21, [sp, #0x20]
+3377748- 1a3e854: f9400bf7     	ldr	x23, [sp, #0x10]
+3377749- 1a3e858: a8c47bfd     	ldp	x29, x30, [sp], #0x40
+3377750- 1a3e85c: d65f03c0     	ret
+3377751-
+3377752-0000000001a3e860 <Renderer::Device::SetScissor(int, int, int, int)>:
+3377753- 1a3e860: a9bc7bfd     	stp	x29, x30, [sp, #-0x40]!
+3377754- 1a3e864: f9000bf7     	str	x23, [sp, #0x10]
+3377755- 1a3e868: a90257f6     	stp	x22, x21, [sp, #0x20]
+3377756- 1a3e86c: a9034ff4     	stp	x20, x19, [sp, #0x30]
+3377757- 1a3e870: 910003fd     	mov	x29, sp
+3377758- 1a3e874: b95bcc08     	ldr	w8, [x0, #0x1bcc]
+3377759- 1a3e878: 2a0403f3     	mov	w19, w4
+3377760- 1a3e87c: 2a0303f5     	mov	w21, w3
+3377761- 1a3e880: aa0003f4     	mov	x20, x0
+--
+3378929- 1a3fa68: 9108637c     	add	x28, x27, #0x218
+3378930- 1a3fa6c: 39086368     	strb	w8, [x27, #0x218]
+3378931- 1a3fa70: 9409f440     	bl	0x1cbcb70 <_ZN14ShaderPipeline3GetEv@plt>
+3378932- 1a3fa74: 5285eaa8     	mov	w8, #0x2f55             // =12117
+3378933- 1a3fa78: 39486369     	ldrb	w9, [x27, #0x218]
+3378934- 1a3fa7c: 38686808     	ldrb	w8, [x0, x8]
+3378935- 1a3fa80: 7100011f     	cmp	w8, #0x0
+3378936- 1a3fa84: 1a9f07f7     	cset	w23, ne
+3378937- 1a3fa88: 34000289     	cbz	w9, 0x1a3fad8 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0x21c>
+3378938- 1a3fa8c: 29730ba9     	ldp	w9, w2, [x29, #-0x68]
+3378939- 1a3fa90: b91cee69     	str	w9, [x19, #0x1cec]
+3378940- 1a3fa94: 340065a8     	cbz	w8, 0x1a40748 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0xe8c>
+3378941- 1a3fa98: b85a03a3     	ldur	w3, [x29, #-0x60]
+3378942- 1a3fa9c: 2a1f03e0     	mov	w0, wzr
+3378943- 1a3faa0: 2a1f03e1     	mov	w1, wzr
+3378944: 1a3faa4: 9409f28b     	bl	0x1cbc4d0 <glViewport@plt>
+3378945- 1a3faa8: b95d3268     	ldr	w8, [x19, #0x1d30]
+3378946- 1a3faac: 34006c68     	cbz	w8, 0x1a40838 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0xf7c>
+3378947- 1a3fab0: 52818220     	mov	w0, #0xc11              // =3089
+3378948- 1a3fab4: 9409f28b     	bl	0x1cbc4e0 <glDisable@plt>
+3378949- 1a3fab8: 2a1f03f6     	mov	w22, wzr
+3378950- 1a3fabc: 52800037     	mov	w23, #0x1               // =1
+3378951- 1a3fac0: b91d327f     	str	wzr, [x19, #0x1d30]
+3378952- 1a3fac4: 1400004f     	b	0x1a3fc00 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0x344>
+3378953- 1a3fac8: 2a1f03f7     	mov	w23, wzr
+3378954- 1a3facc: 9108637c     	add	x28, x27, #0x218
+3378955- 1a3fad0: f90007ff     	str	xzr, [sp, #0x8]
+3378956- 1a3fad4: 3908637f     	strb	wzr, [x27, #0x218]
+3378957- 1a3fad8: b9401668     	ldr	w8, [x19, #0x14]
+3378958- 1a3fadc: 52839509     	mov	w9, #0x1ca8             // =7336
+3378959- 1a3fae0: 5283938a     	mov	w10, #0x1c9c            // =7324
+3378960- 1a3fae4: 8b090269     	add	x9, x19, x9
+3378961- 1a3fae8: 8b0a026a     	add	x10, x19, x10
+3378962- 1a3faec: 7100051f     	cmp	w8, #0x1
+3378963- 1a3faf0: 9a8a0128     	csel	x8, x9, x10, eq
+3378964- 1a3faf4: 1a9f17f6     	cset	w22, eq
+--
+3378982- 1a3fb3c: 0e063c09     	umov	w9, v0.h[1]
+3378983- 1a3fb40: 0e0a3c0a     	umov	w10, v0.h[2]
+3378984- 1a3fb44: 0e0e3c0b     	umov	w11, v0.h[3]
+3378985- 1a3fb48: 12000108     	and	w8, w8, #0x1
+3378986- 1a3fb4c: 331f0128     	bfi	w8, w9, #1, #1
+3378987- 1a3fb50: 528001e9     	mov	w9, #0xf                // =15
+3378988- 1a3fb54: 331e0148     	bfi	w8, w10, #2, #1
+3378989- 1a3fb58: 2a0b0d08     	orr	w8, w8, w11, lsl #3
+3378990- 1a3fb5c: 6a28013f     	bics	wzr, w9, w8
+3378991- 1a3fb60: 54000120     	b.eq	0x1a3fb84 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0x2c8>
+3378992- 1a3fb64: 0e0c3c21     	mov	w1, v1.s[1]
+3378993- 1a3fb68: 0e143c22     	mov	w2, v1.s[2]
+3378994- 1a3fb6c: 0e1c3c23     	mov	w3, v1.s[3]
+3378995- 1a3fb70: 1e260020     	fmov	w0, s1
+3378996- 1a3fb74: 3d800be1     	str	q1, [sp, #0x20]
+3378997: 1a3fb78: 9409f256     	bl	0x1cbc4d0 <glViewport@plt>
+3378998- 1a3fb7c: 3dc00be0     	ldr	q0, [sp, #0x20]
+3378999- 1a3fb80: 3d800360     	str	q0, [x27]
+3379000- 1a3fb84: b95d3268     	ldr	w8, [x19, #0x1d30]
+3379001- 1a3fb88: 7100051f     	cmp	w8, #0x1
+3379002- 1a3fb8c: 540000a0     	b.eq	0x1a3fba0 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0x2e4>
+3379003- 1a3fb90: 52818220     	mov	w0, #0xc11              // =3089
+3379004- 1a3fb94: 9409f25b     	bl	0x1cbc500 <glEnable@plt>
+3379005- 1a3fb98: 52800028     	mov	w8, #0x1                // =1
+3379006- 1a3fb9c: b91d3268     	str	w8, [x19, #0x1d30]
+3379007- 1a3fba0: 3cc54321     	ldur	q1, [x25, #0x54]
+3379008- 1a3fba4: 3dc00760     	ldr	q0, [x27, #0x10]
+3379009- 1a3fba8: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3379010- 1a3fbac: 0e612800     	xtn	v0.4h, v0.4s
+3379011- 1a3fbb0: 0e023c08     	umov	w8, v0.h[0]
+3379012- 1a3fbb4: 0e063c09     	umov	w9, v0.h[1]
+3379013- 1a3fbb8: 0e0a3c0a     	umov	w10, v0.h[2]
+3379014- 1a3fbbc: 0e0e3c0b     	umov	w11, v0.h[3]
+3379015- 1a3fbc0: 12000108     	and	w8, w8, #0x1
+3379016- 1a3fbc4: 331f0128     	bfi	w8, w9, #1, #1
+3379017- 1a3fbc8: 528001e9     	mov	w9, #0xf                // =15
+--
+3379766- 1a4077c: 5e21d800     	scvtf	s0, s0
+3379767- 1a40780: 1e211809     	fdiv	s9, s0, s1
+3379768- 1a40784: bd5f1280     	ldr	s0, [x20, #0x1f10]
+3379769- 1a40788: bd5f1a81     	ldr	s1, [x20, #0x1f18]
+3379770- 1a4078c: 1f080c84     	fmadd	s4, s4, s8, s3
+3379771- 1a40790: 1e212800     	fadd	s0, s0, s1
+3379772- 1a40794: 1e300082     	fcvtms	w2, s4
+3379773- 1a40798: 1e203840     	fsub	s0, s2, s0
+3379774- 1a4079c: bd5f0e82     	ldr	s2, [x20, #0x1f0c]
+3379775- 1a407a0: 1f080c42     	fmadd	s2, s2, s8, s3
+3379776- 1a407a4: 1f090c00     	fmadd	s0, s0, s9, s3
+3379777- 1a407a8: 1f090c21     	fmadd	s1, s1, s9, s3
+3379778- 1a407ac: 1e300040     	fcvtms	w0, s2
+3379779- 1a407b0: 1e300001     	fcvtms	w1, s0
+3379780- 1a407b4: 1e300023     	fcvtms	w3, s1
+3379781: 1a407b8: 9409ef46     	bl	0x1cbc4d0 <glViewport@plt>
+3379782- 1a407bc: b95f2289     	ldr	w9, [x20, #0x1f20]
+3379783- 1a407c0: b95f2a88     	ldr	w8, [x20, #0x1f28]
+3379784- 1a407c4: b940126a     	ldr	w10, [x19, #0x10]
+3379785- 1a407c8: b95d326b     	ldr	w11, [x19, #0x1d30]
+3379786- 1a407cc: 0b080129     	add	w9, w9, w8
+3379787- 1a407d0: 4b090156     	sub	w22, w10, w9
+3379788- 1a407d4: 7100057f     	cmp	w11, #0x1
+3379789- 1a407d8: 540000c0     	b.eq	0x1a407f0 <Renderer::Device::PrepareDraw(Renderer&, Renderer::Context&)+0xf34>
+3379790- 1a407dc: 52818220     	mov	w0, #0xc11              // =3089
+3379791- 1a407e0: 9409ef48     	bl	0x1cbc500 <glEnable@plt>
+3379792- 1a407e4: 52800028     	mov	w8, #0x1                // =1
+3379793- 1a407e8: b91d3268     	str	w8, [x19, #0x1d30]
+3379794- 1a407ec: b95f2a88     	ldr	w8, [x20, #0x1f28]
+3379795- 1a407f0: bd5f1e80     	ldr	s0, [x20, #0x1f1c]
+3379796- 1a407f4: 1e2202c2     	scvtf	s2, w22
+3379797- 1a407f8: bd5f2681     	ldr	s1, [x20, #0x1f24]
+3379798- 1a407fc: 1e220103     	scvtf	s3, w8
+3379799- 1a40800: 5e21d800     	scvtf	s0, s0
+3379800- 1a40804: 5e21d821     	scvtf	s1, s1
+3379801- 1a40808: 1e220922     	fmul	s2, s9, s2
+--
+3382742- 1a4347c: 0e023c08     	umov	w8, v0.h[0]
+3382743- 1a43480: 0e063c09     	umov	w9, v0.h[1]
+3382744- 1a43484: 0e0a3c0a     	umov	w10, v0.h[2]
+3382745- 1a43488: 0e0e3c0b     	umov	w11, v0.h[3]
+3382746- 1a4348c: 12000108     	and	w8, w8, #0x1
+3382747- 1a43490: 331f0128     	bfi	w8, w9, #1, #1
+3382748- 1a43494: 528001e9     	mov	w9, #0xf                // =15
+3382749- 1a43498: 331e0148     	bfi	w8, w10, #2, #1
+3382750- 1a4349c: 2a0b0d08     	orr	w8, w8, w11, lsl #3
+3382751- 1a434a0: 6a28013f     	bics	wzr, w9, w8
+3382752- 1a434a4: 54000140     	b.eq	0x1a434cc <Renderer::GammaCorrect()+0x210>
+3382753- 1a434a8: 2a1f03e0     	mov	w0, wzr
+3382754- 1a434ac: 2a1f03e1     	mov	w1, wzr
+3382755- 1a434b0: 2a1503e2     	mov	w2, w21
+3382756- 1a434b4: 2a1603e3     	mov	w3, w22
+3382757: 1a434b8: 9409e406     	bl	0x1cbc4d0 <glViewport@plt>
+3382758- 1a434bc: f900031f     	str	xzr, [x24]
+3382759- 1a434c0: b91bc695     	str	w21, [x20, #0x1bc4]
+3382760- 1a434c4: b91bca96     	str	w22, [x20, #0x1bc8]
+3382761- 1a434c8: f9401274     	ldr	x20, [x19, #0x20]
+3382762- 1a434cc: 3200c3e8     	mov	w8, #0x1010101          // =16843009
+3382763- 1a434d0: 910043e1     	add	x1, sp, #0x10
+3382764- 1a434d4: aa1403e0     	mov	x0, x20
+3382765- 1a434d8: b95ca296     	ldr	w22, [x20, #0x1ca0]
+3382766- 1a434dc: 390053ff     	strb	wzr, [sp, #0x14]
+3382767- 1a434e0: b90013e8     	str	w8, [sp, #0x10]
+3382768- 1a434e4: 9409e89b     	bl	0x1cbd750 <_ZN8Renderer6Device10GetSamplerERK18RenderSamplerState@plt>
+3382769- 1a434e8: b95cfa88     	ldr	w8, [x20, #0x1cf8]
+3382770- 1a434ec: 2a0003f5     	mov	w21, w0
+3382771- 1a434f0: 6b16011f     	cmp	w8, w22
+3382772- 1a434f4: 540000e0     	b.eq	0x1a43510 <Renderer::GammaCorrect()+0x254>
+3382773- 1a434f8: 52909800     	mov	w0, #0x84c0             // =33984
+3382774- 1a434fc: 9409e415     	bl	0x1cbc550 <glActiveTexture@plt>
+3382775- 1a43500: 5281bc20     	mov	w0, #0xde1              // =3553
+3382776- 1a43504: 2a1603e1     	mov	w1, w22
+3382777- 1a43508: 9409e41a     	bl	0x1cbc570 <glBindTexture@plt>
+--
+3383516- 1a44044: 8b080336     	add	x22, x25, x8
+3383517- 1a44048: d0ff7848     	adrp	x8, 0x94e000 <typeinfo name for AbstractTickableSoundInstance+0x140>
+3383518- 1a4404c: 3dc002c0     	ldr	q0, [x22]
+3383519- 1a44050: 3dc21501     	ldr	q1, [x8, #0x850]
+3383520- 1a44054: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3383521- 1a44058: 6e205800     	mvn	v0.16b, v0.16b
+3383522- 1a4405c: 0e612800     	xtn	v0.4h, v0.4s
+3383523- 1a44060: 2e70a800     	umaxv	h0, v0.4h
+3383524- 1a44064: 1e260008     	fmov	w8, s0
+3383525- 1a44068: 36000148     	tbz	w8, #0x0, 0x1a44090 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x2b4>
+3383526- 1a4406c: 2a1f03e0     	mov	w0, wzr
+3383527- 1a44070: 2a1f03e1     	mov	w1, wzr
+3383528- 1a44074: 52804002     	mov	w2, #0x200              // =512
+3383529- 1a44078: 52804003     	mov	w3, #0x200              // =512
+3383530- 1a4407c: 3d8007e1     	str	q1, [sp, #0x10]
+3383531: 1a44080: 9409e114     	bl	0x1cbc4d0 <glViewport@plt>
+3383532- 1a44084: 3dc007e0     	ldr	q0, [sp, #0x10]
+3383533- 1a44088: 3d8002c0     	str	q0, [x22]
+3383534- 1a4408c: f94002f9     	ldr	x25, [x23]
+3383535- 1a44090: b95ca336     	ldr	w22, [x25, #0x1ca0]
+3383536- 1a44094: b95cfb28     	ldr	w8, [x25, #0x1cf8]
+3383537- 1a44098: 6b16011f     	cmp	w8, w22
+3383538- 1a4409c: 540000e0     	b.eq	0x1a440b8 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x2dc>
+3383539- 1a440a0: 52909800     	mov	w0, #0x84c0             // =33984
+3383540- 1a440a4: 9409e12b     	bl	0x1cbc550 <glActiveTexture@plt>
+3383541- 1a440a8: 5281bc20     	mov	w0, #0xde1              // =3553
+3383542- 1a440ac: 2a1603e1     	mov	w1, w22
+3383543- 1a440b0: 9409e130     	bl	0x1cbc570 <glBindTexture@plt>
+3383544- 1a440b4: b91cfb36     	str	w22, [x25, #0x1cf8]
+3383545- 1a440b8: b95d0f28     	ldr	w8, [x25, #0x1d0c]
+3383546- 1a440bc: 6b15011f     	cmp	w8, w21
+3383547- 1a440c0: 540000a0     	b.eq	0x1a440d4 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x2f8>
+3383548- 1a440c4: 2a1f03e0     	mov	w0, wzr
+3383549- 1a440c8: 2a1503e1     	mov	w1, w21
+3383550- 1a440cc: 9409e125     	bl	0x1cbc560 <glBindSampler@plt>
+3383551- 1a440d0: b91d0f35     	str	w21, [x25, #0x1d0c]
+--
+3383574- 1a4412c: 8b080336     	add	x22, x25, x8
+3383575- 1a44130: f0ff7848     	adrp	x8, 0x94f000 <typeinfo name for AbstractTickableSoundInstance+0x1140>
+3383576- 1a44134: 3dc002c0     	ldr	q0, [x22]
+3383577- 1a44138: 3dc2a901     	ldr	q1, [x8, #0xaa0]
+3383578- 1a4413c: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3383579- 1a44140: 6e205800     	mvn	v0.16b, v0.16b
+3383580- 1a44144: 0e612800     	xtn	v0.4h, v0.4s
+3383581- 1a44148: 2e70a800     	umaxv	h0, v0.4h
+3383582- 1a4414c: 1e260008     	fmov	w8, s0
+3383583- 1a44150: 36000148     	tbz	w8, #0x0, 0x1a44178 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x39c>
+3383584- 1a44154: 2a1f03e0     	mov	w0, wzr
+3383585- 1a44158: 2a1f03e1     	mov	w1, wzr
+3383586- 1a4415c: 52802002     	mov	w2, #0x100              // =256
+3383587- 1a44160: 52802003     	mov	w3, #0x100              // =256
+3383588- 1a44164: 3d8003e1     	str	q1, [sp]
+3383589: 1a44168: 9409e0da     	bl	0x1cbc4d0 <glViewport@plt>
+3383590- 1a4416c: 3dc003e0     	ldr	q0, [sp]
+3383591- 1a44170: 3d8002c0     	str	q0, [x22]
+3383592- 1a44174: f94002f9     	ldr	x25, [x23]
+3383593- 1a44178: b95cc736     	ldr	w22, [x25, #0x1cc4]
+3383594- 1a4417c: b95cfb28     	ldr	w8, [x25, #0x1cf8]
+3383595- 1a44180: 6b16011f     	cmp	w8, w22
+3383596- 1a44184: 540000e0     	b.eq	0x1a441a0 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x3c4>
+3383597- 1a44188: 52909800     	mov	w0, #0x84c0             // =33984
+3383598- 1a4418c: 9409e0f1     	bl	0x1cbc550 <glActiveTexture@plt>
+3383599- 1a44190: 5281bc20     	mov	w0, #0xde1              // =3553
+3383600- 1a44194: 2a1603e1     	mov	w1, w22
+3383601- 1a44198: 9409e0f6     	bl	0x1cbc570 <glBindTexture@plt>
+3383602- 1a4419c: b91cfb36     	str	w22, [x25, #0x1cf8]
+3383603- 1a441a0: b95d0f28     	ldr	w8, [x25, #0x1d0c]
+3383604- 1a441a4: 6b15011f     	cmp	w8, w21
+3383605- 1a441a8: 540000a0     	b.eq	0x1a441bc <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x3e0>
+3383606- 1a441ac: 2a1f03e0     	mov	w0, wzr
+3383607- 1a441b0: 2a1503e1     	mov	w1, w21
+3383608- 1a441b4: 9409e0eb     	bl	0x1cbc560 <glBindSampler@plt>
+3383609- 1a441b8: b91d0f35     	str	w21, [x25, #0x1d0c]
+--
+3383630- 1a4420c: 8b080336     	add	x22, x25, x8
+3383631- 1a44210: 90ff7868     	adrp	x8, 0x950000 <typeinfo name for AbstractTickableSoundInstance+0x2140>
+3383632- 1a44214: 3dc002c0     	ldr	q0, [x22]
+3383633- 1a44218: 3dc0e901     	ldr	q1, [x8, #0x3a0]
+3383634- 1a4421c: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3383635- 1a44220: 6e205800     	mvn	v0.16b, v0.16b
+3383636- 1a44224: 0e612800     	xtn	v0.4h, v0.4s
+3383637- 1a44228: 2e70a800     	umaxv	h0, v0.4h
+3383638- 1a4422c: 1e260008     	fmov	w8, s0
+3383639- 1a44230: 36000148     	tbz	w8, #0x0, 0x1a44258 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x47c>
+3383640- 1a44234: 2a1f03e0     	mov	w0, wzr
+3383641- 1a44238: 2a1f03e1     	mov	w1, wzr
+3383642- 1a4423c: 52801002     	mov	w2, #0x80               // =128
+3383643- 1a44240: 52801003     	mov	w3, #0x80               // =128
+3383644- 1a44244: 3d8003e1     	str	q1, [sp]
+3383645: 1a44248: 9409e0a2     	bl	0x1cbc4d0 <glViewport@plt>
+3383646- 1a4424c: 3dc003e0     	ldr	q0, [sp]
+3383647- 1a44250: 3d8002c0     	str	q0, [x22]
+3383648- 1a44254: f94002f9     	ldr	x25, [x23]
+3383649- 1a44258: b95ccb36     	ldr	w22, [x25, #0x1cc8]
+3383650- 1a4425c: b95cfb28     	ldr	w8, [x25, #0x1cf8]
+3383651- 1a44260: 6b16011f     	cmp	w8, w22
+3383652- 1a44264: 540000e0     	b.eq	0x1a44280 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x4a4>
+3383653- 1a44268: 52909800     	mov	w0, #0x84c0             // =33984
+3383654- 1a4426c: 9409e0b9     	bl	0x1cbc550 <glActiveTexture@plt>
+3383655- 1a44270: 5281bc20     	mov	w0, #0xde1              // =3553
+3383656- 1a44274: 2a1603e1     	mov	w1, w22
+3383657- 1a44278: 9409e0be     	bl	0x1cbc570 <glBindTexture@plt>
+3383658- 1a4427c: b91cfb36     	str	w22, [x25, #0x1cf8]
+3383659- 1a44280: b95d0f28     	ldr	w8, [x25, #0x1d0c]
+3383660- 1a44284: 6b15011f     	cmp	w8, w21
+3383661- 1a44288: 540000a0     	b.eq	0x1a4429c <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x4c0>
+3383662- 1a4428c: 2a1f03e0     	mov	w0, wzr
+3383663- 1a44290: 2a1503e1     	mov	w1, w21
+3383664- 1a44294: 9409e0b3     	bl	0x1cbc560 <glBindSampler@plt>
+3383665- 1a44298: b91d0f35     	str	w21, [x25, #0x1d0c]
+--
+3383686- 1a442ec: 8b080336     	add	x22, x25, x8
+3383687- 1a442f0: d0ff7848     	adrp	x8, 0x94e000 <typeinfo name for AbstractTickableSoundInstance+0x140>
+3383688- 1a442f4: 3dc002c0     	ldr	q0, [x22]
+3383689- 1a442f8: 3dc31101     	ldr	q1, [x8, #0xc40]
+3383690- 1a442fc: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3383691- 1a44300: 6e205800     	mvn	v0.16b, v0.16b
+3383692- 1a44304: 0e612800     	xtn	v0.4h, v0.4s
+3383693- 1a44308: 2e70a800     	umaxv	h0, v0.4h
+3383694- 1a4430c: 1e260008     	fmov	w8, s0
+3383695- 1a44310: 36000148     	tbz	w8, #0x0, 0x1a44338 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x55c>
+3383696- 1a44314: 2a1f03e0     	mov	w0, wzr
+3383697- 1a44318: 2a1f03e1     	mov	w1, wzr
+3383698- 1a4431c: 52800802     	mov	w2, #0x40               // =64
+3383699- 1a44320: 52800803     	mov	w3, #0x40               // =64
+3383700- 1a44324: 3d8007e1     	str	q1, [sp, #0x10]
+3383701: 1a44328: 9409e06a     	bl	0x1cbc4d0 <glViewport@plt>
+3383702- 1a4432c: 3dc007e0     	ldr	q0, [sp, #0x10]
+3383703- 1a44330: 3d8002c0     	str	q0, [x22]
+3383704- 1a44334: f94002f9     	ldr	x25, [x23]
+3383705- 1a44338: b95ccf36     	ldr	w22, [x25, #0x1ccc]
+3383706- 1a4433c: b95cfb28     	ldr	w8, [x25, #0x1cf8]
+3383707- 1a44340: 6b16011f     	cmp	w8, w22
+3383708- 1a44344: 540000e0     	b.eq	0x1a44360 <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x584>
+3383709- 1a44348: 52909800     	mov	w0, #0x84c0             // =33984
+3383710- 1a4434c: 9409e081     	bl	0x1cbc550 <glActiveTexture@plt>
+3383711- 1a44350: 5281bc20     	mov	w0, #0xde1              // =3553
+3383712- 1a44354: 2a1603e1     	mov	w1, w22
+3383713- 1a44358: 9409e086     	bl	0x1cbc570 <glBindTexture@plt>
+3383714- 1a4435c: b91cfb36     	str	w22, [x25, #0x1cf8]
+3383715- 1a44360: b95d0f28     	ldr	w8, [x25, #0x1d0c]
+3383716- 1a44364: 6b15011f     	cmp	w8, w21
+3383717- 1a44368: 540000a0     	b.eq	0x1a4437c <Renderer::CaptureThumbnail(ImageFileBuffer*)+0x5a0>
+3383718- 1a4436c: 2a1f03e0     	mov	w0, wzr
+3383719- 1a44370: 2a1503e1     	mov	w1, w21
+3383720- 1a44374: 9409e07b     	bl	0x1cbc560 <glBindSampler@plt>
+3383721- 1a44378: b91d0f35     	str	w21, [x25, #0x1d0c]
+--
+3383968- 1a44724: 0e063c09     	umov	w9, v0.h[1]
+3383969- 1a44728: 0e0a3c0a     	umov	w10, v0.h[2]
+3383970- 1a4472c: 0e0e3c0b     	umov	w11, v0.h[3]
+3383971- 1a44730: 12000108     	and	w8, w8, #0x1
+3383972- 1a44734: 331f0128     	bfi	w8, w9, #1, #1
+3383973- 1a44738: 528001e9     	mov	w9, #0xf                // =15
+3383974- 1a4473c: 331e0148     	bfi	w8, w10, #2, #1
+3383975- 1a44740: 2a0b0d08     	orr	w8, w8, w11, lsl #3
+3383976- 1a44744: 6a28013f     	bics	wzr, w9, w8
+3383977- 1a44748: 54000140     	b.eq	0x1a44770 <Renderer::BeginOrderIndependentAlpha()+0x208>
+3383978- 1a4474c: 0e0c3c21     	mov	w1, v1.s[1]
+3383979- 1a44750: 0e1c3c23     	mov	w3, v1.s[3]
+3383980- 1a44754: 1e260020     	fmov	w0, s1
+3383981- 1a44758: 2a1603e2     	mov	w2, w22
+3383982- 1a4475c: 3d8003e1     	str	q1, [sp]
+3383983: 1a44760: 9409df5c     	bl	0x1cbc4d0 <glViewport@plt>
+3383984- 1a44764: 3dc003e0     	ldr	q0, [sp]
+3383985- 1a44768: 3d800380     	str	q0, [x28]
+3383986- 1a4476c: f940127b     	ldr	x27, [x19, #0x20]
+3383987- 1a44770: b95d3368     	ldr	w8, [x27, #0x1d30]
+3383988- 1a44774: 7100051f     	cmp	w8, #0x1
+3383989- 1a44778: 540000c0     	b.eq	0x1a44790 <Renderer::BeginOrderIndependentAlpha()+0x228>
+3383990- 1a4477c: 52818220     	mov	w0, #0xc11              // =3089
+3383991- 1a44780: 9409df60     	bl	0x1cbc500 <glEnable@plt>
+3383992- 1a44784: 52800028     	mov	w8, #0x1                // =1
+3383993- 1a44788: b91d3368     	str	w8, [x27, #0x1d30]
+3383994- 1a4478c: f940127b     	ldr	x27, [x19, #0x20]
+3383995- 1a44790: 52837988     	mov	w8, #0x1bcc             // =7116
+3383996- 1a44794: 3cc54321     	ldur	q1, [x25, #0x54]
+3383997- 1a44798: 3ce86b60     	ldr	q0, [x27, x8]
+3383998- 1a4479c: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3383999- 1a447a0: 0e612800     	xtn	v0.4h, v0.4s
+3384000- 1a447a4: 0e023c08     	umov	w8, v0.h[0]
+3384001- 1a447a8: 0e063c09     	umov	w9, v0.h[1]
+3384002- 1a447ac: 0e0a3c0a     	umov	w10, v0.h[2]
+3384003- 1a447b0: 0e0e3c0b     	umov	w11, v0.h[3]
+--
+3384202- 1a44ac4: 0e063c09     	umov	w9, v0.h[1]
+3384203- 1a44ac8: 0e0a3c0a     	umov	w10, v0.h[2]
+3384204- 1a44acc: 0e0e3c0b     	umov	w11, v0.h[3]
+3384205- 1a44ad0: 12000108     	and	w8, w8, #0x1
+3384206- 1a44ad4: 331f0128     	bfi	w8, w9, #1, #1
+3384207- 1a44ad8: 528001e9     	mov	w9, #0xf                // =15
+3384208- 1a44adc: 331e0148     	bfi	w8, w10, #2, #1
+3384209- 1a44ae0: 2a0b0d08     	orr	w8, w8, w11, lsl #3
+3384210- 1a44ae4: 6a28013f     	bics	wzr, w9, w8
+3384211- 1a44ae8: 54000140     	b.eq	0x1a44b10 <Renderer::EndOrderIndependentAlpha()+0x190>
+3384212- 1a44aec: 0e0c3c21     	mov	w1, v1.s[1]
+3384213- 1a44af0: 0e143c22     	mov	w2, v1.s[2]
+3384214- 1a44af4: 0e1c3c23     	mov	w3, v1.s[3]
+3384215- 1a44af8: 1e260020     	fmov	w0, s1
+3384216- 1a44afc: 3d8003e1     	str	q1, [sp]
+3384217: 1a44b00: 9409de74     	bl	0x1cbc4d0 <glViewport@plt>
+3384218- 1a44b04: 3dc003e0     	ldr	q0, [sp]
+3384219- 1a44b08: 3d8002c0     	str	q0, [x22]
+3384220- 1a44b0c: f9401279     	ldr	x25, [x19, #0x20]
+3384221- 1a44b10: b95d3328     	ldr	w8, [x25, #0x1d30]
+3384222- 1a44b14: 7100051f     	cmp	w8, #0x1
+3384223- 1a44b18: 540000c0     	b.eq	0x1a44b30 <Renderer::EndOrderIndependentAlpha()+0x1b0>
+3384224- 1a44b1c: 52818220     	mov	w0, #0xc11              // =3089
+3384225- 1a44b20: 9409de78     	bl	0x1cbc500 <glEnable@plt>
+3384226- 1a44b24: 52800028     	mov	w8, #0x1                // =1
+3384227- 1a44b28: b91d3328     	str	w8, [x25, #0x1d30]
+3384228- 1a44b2c: f9401279     	ldr	x25, [x19, #0x20]
+3384229- 1a44b30: 52837988     	mov	w8, #0x1bcc             // =7116
+3384230- 1a44b34: 3dc00741     	ldr	q1, [x26, #0x10]
+3384231- 1a44b38: 3ce86b20     	ldr	q0, [x25, x8]
+3384232- 1a44b3c: 6ea18c00     	cmeq	v0.4s, v0.4s, v1.4s
+3384233- 1a44b40: 0e612800     	xtn	v0.4h, v0.4s
+3384234- 1a44b44: 0e023c08     	umov	w8, v0.h[0]
+3384235- 1a44b48: 0e063c09     	umov	w9, v0.h[1]
+3384236- 1a44b4c: 0e0a3c0a     	umov	w10, v0.h[2]
+3384237- 1a44b50: 0e0e3c0b     	umov	w11, v0.h[3]
+--
+3417676- 1a64d14: 5291a800     	mov	w0, #0x8d40             // =36160
+3417677- 1a64d18: 94096236     	bl	0x1cbd5f0 <glCheckFramebufferStatus@plt>
+3417678- 1a64d1c: 2a0003f6     	mov	w22, w0
+3417679- 1a64d20: 52919aa8     	mov	w8, #0x8cd5             // =36053
+3417680- 1a64d24: 6b08001f     	cmp	w0, w8
+3417681- 1a64d28: 54001561     	b.ne	0x1a64fd4 <ShaderAlbedoBaker::Bake(ShaderAlbedoRequest const&, ShaderAlbedoBaker::Entry&)+0x48c>
+3417682- 1a64d2c: d10033a1     	sub	x1, x29, #0xc
+3417683- 1a64d30: 52800020     	mov	w0, #0x1                // =1
+3417684- 1a64d34: b81f43b8     	stur	w24, [x29, #-0xc]
+3417685- 1a64d38: 9409624a     	bl	0x1cbd660 <glDrawBuffers@plt>
+3417686- 1a64d3c: 3dc007e0     	ldr	q0, [sp, #0x10]
+3417687- 1a64d40: 2a1f03e0     	mov	w0, wzr
+3417688- 1a64d44: 2a1f03e1     	mov	w1, wzr
+3417689- 1a64d48: 0e0c3c03     	mov	w3, v0.s[1]
+3417690- 1a64d4c: 1e260002     	fmov	w2, s0
+3417691: 1a64d50: 94095de0     	bl	0x1cbc4d0 <glViewport@plt>
+3417692- 1a64d54: 52817c40     	mov	w0, #0xbe2              // =3042
+3417693- 1a64d58: 94095de2     	bl	0x1cbc4e0 <glDisable@plt>
+3417694- 1a64d5c: 52816e20     	mov	w0, #0xb71              // =2929
+3417695- 1a64d60: 94095de0     	bl	0x1cbc4e0 <glDisable@plt>
+3417696- 1a64d64: 52818220     	mov	w0, #0xc11              // =3089
+3417697- 1a64d68: 94095dde     	bl	0x1cbc4e0 <glDisable@plt>
+3417698- 1a64d6c: 52816880     	mov	w0, #0xb44              // =2884
+3417699- 1a64d70: 94095ddc     	bl	0x1cbc4e0 <glDisable@plt>
+3417700- 1a64d74: 52817200     	mov	w0, #0xb90              // =2960
+3417701- 1a64d78: 94095dda     	bl	0x1cbc4e0 <glDisable@plt>
+3417702- 1a64d7c: 52800020     	mov	w0, #0x1                // =1
+3417703- 1a64d80: 52800021     	mov	w1, #0x1                // =1
+3417704- 1a64d84: 52800022     	mov	w2, #0x1                // =1
+3417705- 1a64d88: 52800023     	mov	w3, #0x1                // =1
+3417706- 1a64d8c: 94095dd9     	bl	0x1cbc4f0 <glColorMask@plt>
+3417707- 1a64d90: b9400280     	ldr	w0, [x20]
+3417708- 1a64d94: 94095de3     	bl	0x1cbc520 <glUseProgram@plt>
+3417709- 1a64d98: b9401280     	ldr	w0, [x20, #0x10]
+3417710- 1a64d9c: b94002a1     	ldr	w1, [x21]
+3417711- 1a64da0: 94095de8     	bl	0x1cbc540 <glUniform1i@plt>
+--
+3423081- 1a6a080: 7100009f     	cmp	w4, #0x0
+3423082- 1a6a084: 5400088d     	b.le	0x1a6a194 <ShaderFxaa::Apply(unsigned int, int, int, int, unsigned int)+0x160>
+3423083- 1a6a088: 5291a800     	mov	w0, #0x8d40             // =36160
+3423084- 1a6a08c: 2a1803e1     	mov	w1, w24
+3423085- 1a6a090: 2a0503f7     	mov	w23, w5
+3423086- 1a6a094: 9409490b     	bl	0x1cbc4c0 <glBindFramebuffer@plt>
+3423087- 1a6a098: 52919c08     	mov	w8, #0x8ce0             // =36064
+3423088- 1a6a09c: d10033a1     	sub	x1, x29, #0xc
+3423089- 1a6a0a0: 52800020     	mov	w0, #0x1                // =1
+3423090- 1a6a0a4: b81f43a8     	stur	w8, [x29, #-0xc]
+3423091- 1a6a0a8: 94094d6e     	bl	0x1cbd660 <glDrawBuffers@plt>
+3423092- 1a6a0ac: 2a1f03e0     	mov	w0, wzr
+3423093- 1a6a0b0: 2a1f03e1     	mov	w1, wzr
+3423094- 1a6a0b4: 2a1603e2     	mov	w2, w22
+3423095- 1a6a0b8: 2a1503e3     	mov	w3, w21
+3423096: 1a6a0bc: 94094905     	bl	0x1cbc4d0 <glViewport@plt>
+3423097- 1a6a0c0: b9400260     	ldr	w0, [x19]
+3423098- 1a6a0c4: 94094917     	bl	0x1cbc520 <glUseProgram@plt>
+3423099- 1a6a0c8: 2a1703e0     	mov	w0, w23
+3423100- 1a6a0cc: 94094921     	bl	0x1cbc550 <glActiveTexture@plt>
+3423101- 1a6a0d0: b9400a61     	ldr	w1, [x19, #0x8]
+3423102- 1a6a0d4: 5281bc20     	mov	w0, #0xde1              // =3553
+3423103- 1a6a0d8: 94094926     	bl	0x1cbc570 <glBindTexture@plt>
+3423104- 1a6a0dc: 129097e8     	mov	w8, #-0x84c0            // =-33984
+3423105- 1a6a0e0: b9401261     	ldr	w1, [x19, #0x10]
+3423106- 1a6a0e4: 0b0802f5     	add	w21, w23, w8
+3423107- 1a6a0e8: 2a1503e0     	mov	w0, w21
+3423108- 1a6a0ec: 9409491d     	bl	0x1cbc560 <glBindSampler@plt>
+3423109- 1a6a0f0: b9401e60     	ldr	w0, [x19, #0x1c]
+3423110- 1a6a0f4: 2a1503e1     	mov	w1, w21
+3423111- 1a6a0f8: 94094912     	bl	0x1cbc540 <glUniform1i@plt>
+3423112- 1a6a0fc: 2d440660     	ldp	s0, s1, [x19, #0x20]
+3423113- 1a6a100: 1e2e1002     	fmov	s2, #1.00000000
+3423114- 1a6a104: b9401660     	ldr	w0, [x19, #0x14]
+3423115- 1a6a108: 5e21d800     	scvtf	s0, s0
+3423116- 1a6a10c: 5e21d821     	scvtf	s1, s1
+--
+3478390- 1a9f984: 5291a800     	mov	w0, #0x8d40             // =36160
+3478391- 1a9f988: 52919c01     	mov	w1, #0x8ce0             // =36064
+3478392- 1a9f98c: 5281bc22     	mov	w2, #0xde1              // =3553
+3478393- 1a9f990: 2a1f03e4     	mov	w4, wzr
+3478394- 1a9f994: b9828328     	ldrsw	x8, [x25, #0x280]
+3478395- 1a9f998: 8b080b28     	add	x8, x25, x8, lsl #2
+3478396- 1a9f99c: b9427903     	ldr	w3, [x8, #0x278]
+3478397- 1a9f9a0: 94087710     	bl	0x1cbd5e0 <glFramebufferTexture2D@plt>
+3478398- 1a9f9a4: d10153a1     	sub	x1, x29, #0x54
+3478399- 1a9f9a8: 52800020     	mov	w0, #0x1                // =1
+3478400- 1a9f9ac: 9408772d     	bl	0x1cbd660 <glDrawBuffers@plt>
+3478401- 1a9f9b0: b9428b22     	ldr	w2, [x25, #0x288]
+3478402- 1a9f9b4: 2a1f03e0     	mov	w0, wzr
+3478403- 1a9f9b8: b9428f23     	ldr	w3, [x25, #0x28c]
+3478404- 1a9f9bc: 2a1f03e1     	mov	w1, wzr
+3478405: 1a9f9c0: 940872c4     	bl	0x1cbc4d0 <glViewport@plt>
+3478406- 1a9f9c4: 910a5328     	add	x8, x25, #0x294
+3478407- 1a9f9c8: 3dc00100     	ldr	q0, [x8]
+3478408- 1a9f9cc: 3c9d03a0     	stur	q0, [x29, #-0x30]
+3478409- 1a9f9d0: b50004fa     	cbnz	x26, 0x1a9fa6c <ShaderPipeline::BeginWorld(ShaderWorldState const&, int, int)+0x388>
+3478410- 1a9f9d4: 528004c8     	mov	w8, #0x26               // =38
+3478411- 1a9f9d8: d101c3a1     	sub	x1, x29, #0x70
+3478412- 1a9f9dc: 9101a3e2     	add	x2, sp, #0x68
+3478413- 1a9f9e0: aa1503e0     	mov	x0, x21
+3478414- 1a9f9e4: 381a43bf     	sturb	wzr, [x29, #-0x5c]
+3478415- 1a9f9e8: 381903a8     	sturb	w8, [x29, #-0x70]
+3478416- 1a9f9ec: f0ff75a8     	adrp	x8, 0x956000 <typeinfo name for ConsoleSoundEngine::ScheduledSound+0x591b>
+3478417- 1a9f9f0: 9114cd08     	add	x8, x8, #0x533
+3478418- 1a9f9f4: a906ffff     	stp	xzr, xzr, [sp, #0x68]
+3478419- 1a9f9f8: f9003fff     	str	xzr, [sp, #0x78]
+3478420- 1a9f9fc: 3dc00100     	ldr	q0, [x8]
+3478421- 1a9fa00: 528d8de8     	mov	w8, #0x6c6f             // =27759
+3478422- 1a9fa04: 72ae4de8     	movk	w8, #0x726f, lsl #16
+3478423- 1a9fa08: b800f368     	stur	w8, [x27, #0xf]
+3478424- 1a9fa0c: d10143a8     	sub	x8, x29, #0x50
+3478425- 1a9fa10: 3d800360     	str	q0, [x27]
+--
+3479220- 1aa0624: 94086fb3     	bl	0x1cbc4f0 <glColorMask@plt>
+3479221- 1aa0628: 52800020     	mov	w0, #0x1                // =1
+3479222- 1aa062c: 94087411     	bl	0x1cbd670 <glDepthMask@plt>
+3479223- 1aa0630: 52801fe0     	mov	w0, #0xff               // =255
+3479224- 1aa0634: 94087413     	bl	0x1cbd680 <glStencilMask@plt>
+3479225- 1aa0638: d2919c08     	mov	x8, #0x8ce0             // =36064
+3479226- 1aa063c: 910003e1     	mov	x1, sp
+3479227- 1aa0640: f2d19c28     	movk	x8, #0x8ce1, lsl #32
+3479228- 1aa0644: 52800040     	mov	w0, #0x2                // =2
+3479229- 1aa0648: f90003e8     	str	x8, [sp]
+3479230- 1aa064c: 94087405     	bl	0x1cbd660 <glDrawBuffers@plt>
+3479231- 1aa0650: b9469e62     	ldr	w2, [x19, #0x69c]
+3479232- 1aa0654: 2a1f03e0     	mov	w0, wzr
+3479233- 1aa0658: 2a1f03e1     	mov	w1, wzr
+3479234- 1aa065c: 2a0203e3     	mov	w3, w2
+3479235: 1aa0660: 94086f9c     	bl	0x1cbc4d0 <glViewport@plt>
+3479236- 1aa0664: 1e2e1000     	fmov	s0, #1.00000000
+3479237- 1aa0668: 52909f20     	mov	w0, #0x84f9             // =34041
+3479238- 1aa066c: 2a1f03e1     	mov	w1, wzr
+3479239- 1aa0670: 2a1f03e2     	mov	w2, wzr
+3479240- 1aa0674: 94087a7f     	bl	0x1cbf070 <glClearBufferfi@plt>
+3479241- 1aa0678: b9469668     	ldr	w8, [x19, #0x694]
+3479242- 1aa067c: 340000e8     	cbz	w8, 0x1aa0698 <ShaderPipeline::BeginShadow()+0x104>
+3479243- 1aa0680: 395ab268     	ldrb	w8, [x19, #0x6ac]
+3479244- 1aa0684: 340000a8     	cbz	w8, 0x1aa0698 <ShaderPipeline::BeginShadow()+0x104>
+3479245- 1aa0688: 911ac262     	add	x2, x19, #0x6b0
+3479246- 1aa068c: 52830000     	mov	w0, #0x1800             // =6144
+3479247- 1aa0690: 2a1f03e1     	mov	w1, wzr
+3479248- 1aa0694: 94087a67     	bl	0x1cbf030 <glClearBufferfv@plt>
+3479249- 1aa0698: b9469a68     	ldr	w8, [x19, #0x698]
+3479250- 1aa069c: 340000e8     	cbz	w8, 0x1aa06b8 <ShaderPipeline::BeginShadow()+0x124>
+3479251- 1aa06a0: 395ab668     	ldrb	w8, [x19, #0x6ad]
+3479252- 1aa06a4: 340000a8     	cbz	w8, 0x1aa06b8 <ShaderPipeline::BeginShadow()+0x124>
+3479253- 1aa06a8: 911b0262     	add	x2, x19, #0x6c0
+3479254- 1aa06ac: 52830000     	mov	w0, #0x1800             // =6144
+3479255- 1aa06b0: 52800021     	mov	w1, #0x1                // =1
+--
+3482226- 1aa3494: a90d7fff     	stp	xzr, xzr, [sp, #0xd0]
+3482227- 1aa3498: f90073ff     	str	xzr, [sp, #0xe0]
+3482228- 1aa349c: 360005db     	tbz	w27, #0x0, 0x1aa3554 <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0x1d0>
+3482229- 1aa34a0: 5291a800     	mov	w0, #0x8d40             // =36160
+3482230- 1aa34a4: 2a1903e1     	mov	w1, w25
+3482231- 1aa34a8: 94086406     	bl	0x1cbc4c0 <glBindFramebuffer@plt>
+3482232- 1aa34ac: 52919c08     	mov	w8, #0x8ce0             // =36064
+3482233- 1aa34b0: d10383a1     	sub	x1, x29, #0xe0
+3482234- 1aa34b4: 52800020     	mov	w0, #0x1                // =1
+3482235- 1aa34b8: b81203a8     	stur	w8, [x29, #-0xe0]
+3482236- 1aa34bc: 94086869     	bl	0x1cbd660 <glDrawBuffers@plt>
+3482237- 1aa34c0: 2a1f03e0     	mov	w0, wzr
+3482238- 1aa34c4: 2a1f03e1     	mov	w1, wzr
+3482239- 1aa34c8: 2a1803e2     	mov	w2, w24
+3482240- 1aa34cc: 2a1503e3     	mov	w3, w21
+3482241: 1aa34d0: 94086400     	bl	0x1cbc4d0 <glViewport@plt>
+3482242- 1aa34d4: aa1f03f9     	mov	x25, xzr
+3482243- 1aa34d8: aa1f03f5     	mov	x21, xzr
+3482244- 1aa34dc: 14000124     	b	0x1aa396c <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0x5e8>
+3482245- 1aa34e0: 35005656     	cbnz	w22, 0x1aa3fa8 <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0xc24>
+3482246- 1aa34e4: 3943a3e8     	ldrb	w8, [sp, #0xe8]
+3482247- 1aa34e8: f9407be9     	ldr	x9, [sp, #0xf0]
+3482248- 1aa34ec: d341fd0a     	lsr	x10, x8, #1
+3482249- 1aa34f0: 7200011f     	tst	w8, #0x1
+3482250- 1aa34f4: 9a890149     	csel	x9, x10, x9, eq
+3482251- 1aa34f8: b4005589     	cbz	x9, 0x1aa3fa8 <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0xc24>
+3482252- 1aa34fc: f9407fe9     	ldr	x9, [sp, #0xf8]
+3482253- 1aa3500: 9103a3ea     	add	x10, sp, #0xe8
+3482254- 1aa3504: b240014a     	orr	x10, x10, #0x1
+3482255- 1aa3508: 7200011f     	tst	w8, #0x1
+3482256- 1aa350c: f0001ac0     	adrp	x0, 0x1dfe000 <construction vtable for std::__ndk1::basic_istream<char, std::__ndk1::char_traits<char>>-in-std::__ndk1::basic_istringstream<char, std::__ndk1::char_traits<char>, std::__ndk1::allocator<char>>+0x40>
+3482257- 1aa3510: 9139e000     	add	x0, x0, #0xe78
+3482258- 1aa3514: 9a890143     	csel	x3, x10, x9, eq
+3482259- 1aa3518: b0ff7722     	adrp	x2, 0x988000 <typeinfo name for ConsoleSoundEngine::ScheduledSound+0x3791b>
+3482260- 1aa351c: 910d4042     	add	x2, x2, #0x350
+3482261- 1aa3520: 52800061     	mov	w1, #0x3                // =3
+--
+3482515- 1aa3918: 1e2e1008     	fmov	s8, #1.00000000
+3482516- 1aa391c: b94023e8     	ldr	w8, [sp, #0x20]
+3482517- 1aa3920: 2a1f03e0     	mov	w0, wzr
+3482518- 1aa3924: 2a1f03e1     	mov	w1, wzr
+3482519- 1aa3928: 1e220100     	scvtf	s0, w8
+3482520- 1aa392c: b9402be8     	ldr	w8, [sp, #0x28]
+3482521- 1aa3930: 1e220101     	scvtf	s1, w8
+3482522- 1aa3934: 1e200900     	fmul	s0, s8, s0
+3482523- 1aa3938: 1e210901     	fmul	s1, s8, s1
+3482524- 1aa393c: 1e380008     	fcvtzs	w8, s0
+3482525- 1aa3940: 1e380029     	fcvtzs	w9, s1
+3482526- 1aa3944: 7100051f     	cmp	w8, #0x1
+3482527- 1aa3948: 1a9fc502     	csinc	w2, w8, wzr, gt
+3482528- 1aa394c: 7100053f     	cmp	w9, #0x1
+3482529- 1aa3950: 1a9fc523     	csinc	w3, w9, wzr, gt
+3482530: 1aa3954: 940862df     	bl	0x1cbc4d0 <glViewport@plt>
+3482531- 1aa3958: 3942c3e8     	ldrb	w8, [sp, #0xb0]
+3482532- 1aa395c: f9401ff5     	ldr	x21, [sp, #0x38]
+3482533- 1aa3960: 36000068     	tbz	w8, #0x0, 0x1aa396c <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0x5e8>
+3482534- 1aa3964: f94063e0     	ldr	x0, [sp, #0xc0]
+3482535- 1aa3968: 94074e6e     	bl	0x1c77320 <_ZdlPv@plt>
+3482536- 1aa396c: b9400380     	ldr	w0, [x28]
+3482537- 1aa3970: f90017f9     	str	x25, [sp, #0x28]
+3482538- 1aa3974: f9001ff5     	str	x21, [sp, #0x38]
+3482539- 1aa3978: d10383b5     	sub	x21, x29, #0xe0
+3482540- 1aa397c: 940862e9     	bl	0x1cbc520 <glUseProgram@plt>
+3482541- 1aa3980: f9404388     	ldr	x8, [x28, #0x80]
+3482542- 1aa3984: f9573669     	ldr	x9, [x19, #0x2e68]
+3482543- 1aa3988: eb09011f     	cmp	x8, x9
+3482544- 1aa398c: 540000c0     	b.eq	0x1aa39a4 <ShaderPipeline::RunPass(ShaderProgramSource&, bool, unsigned int, int, int)+0x620>
+3482545- 1aa3990: aa1303e0     	mov	x0, x19
+3482546- 1aa3994: aa1c03e1     	mov	x1, x28
+3482547- 1aa3998: 94086dde     	bl	0x1cbf110 <_ZN14ShaderPipeline19UploadFrameUniformsERK19ShaderLinkedProgram@plt>
+3482548- 1aa399c: f9573668     	ldr	x8, [x19, #0x2e68]
+3482549- 1aa39a0: f9004388     	str	x8, [x28, #0x80]
+3482550- 1aa39a4: 911fd268     	add	x8, x19, #0x7f4
+--
+4073573- 1cbc4a8: 913b6210     	add	x16, x16, #0xed8
+4073574- 1cbc4ac: d61f0220     	br	x17
+4073575-
+4073576-0000000001cbc4b0 <_Z21PcKeyboardOverlayDrawii@plt>:
+4073577- 1cbc4b0: 90000bf0     	adrp	x16, 0x1e38000
+4073578- 1cbc4b4: f9477211     	ldr	x17, [x16, #0xee0]
+4073579- 1cbc4b8: 913b8210     	add	x16, x16, #0xee0
+4073580- 1cbc4bc: d61f0220     	br	x17
+4073581-
+4073582-0000000001cbc4c0 <glBindFramebuffer@plt>:
+4073583- 1cbc4c0: 90000bf0     	adrp	x16, 0x1e38000
+4073584- 1cbc4c4: f9477611     	ldr	x17, [x16, #0xee8]
+4073585- 1cbc4c8: 913ba210     	add	x16, x16, #0xee8
+4073586- 1cbc4cc: d61f0220     	br	x17
+4073587-
+4073588:0000000001cbc4d0 <glViewport@plt>:
+4073589- 1cbc4d0: 90000bf0     	adrp	x16, 0x1e38000
+4073590- 1cbc4d4: f9477a11     	ldr	x17, [x16, #0xef0]
+4073591- 1cbc4d8: 913bc210     	add	x16, x16, #0xef0
+4073592- 1cbc4dc: d61f0220     	br	x17
+4073593-
+4073594-0000000001cbc4e0 <glDisable@plt>:
+4073595- 1cbc4e0: 90000bf0     	adrp	x16, 0x1e38000
+4073596- 1cbc4e4: f9477e11     	ldr	x17, [x16, #0xef8]
+4073597- 1cbc4e8: 913be210     	add	x16, x16, #0xef8
+4073598- 1cbc4ec: d61f0220     	br	x17
+4073599-
+4073600-0000000001cbc4f0 <glColorMask@plt>:
+4073601- 1cbc4f0: 90000bf0     	adrp	x16, 0x1e38000
+4073602- 1cbc4f4: f9478211     	ldr	x17, [x16, #0xf00]
+4073603- 1cbc4f8: 913c0210     	add	x16, x16, #0xf00
+4073604- 1cbc4fc: d61f0220     	br	x17
+4073605-
+4073606-0000000001cbc500 <glEnable@plt>:
+4073607- 1cbc500: 90000bf0     	adrp	x16, 0x1e38000
+4073608- 1cbc504: f9478611     	ldr	x17, [x16, #0xf08]
