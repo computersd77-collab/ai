@@ -75,9 +75,9 @@ const POTION_COUNTS  = { x2: Math.round(120 * WS * WS), x5: Math.round(200 * WS 
 // chance das pocoes raras: o TOTAL de pocoes no mundo e sempre exato (soma abaixo); x2 fica fixo e, nas vagas "raras", cada pocao nova sorteia o tipo
 const POTION_X2_COUNT    = Math.round(120 * WS * WS);   // x2: quantia fixa (normal)
 const POTION_RARE_SLOTS  = Math.round(450 * WS * WS);   // vagas de x5 + x10 + outras (velocidade, azul, ima, peso, misteriosa)
-const POTION_CHANCE_X10  = 0.30;                        // chance de uma vaga nova virar x10
-const POTION_CHANCE_X5   = 0.80;                        // chance de virar x5 (o resto vira "outras")
-const POTION_RARE_BORDER = true;                        // true = x5 e x10 nascem perto da linha vermelha (borda); false = perto do centro
+const POTION_CHANCE_X10  = 0.15;                        // chance de uma vaga nova virar x10
+const POTION_CHANCE_X5   = 0.10;                        // chance de virar x5 (o resto vira "outras")
+const POTION_RARE_BORDER = false;                        // true = x5 e x10 nascem perto da linha vermelha (borda); false = perto do centro
 const POTION_BORDER_MIN  = 0.70, POTION_BORDER_MAX = 0.96;   // faixa da borda onde nascem (fracao do raio do mundo)
 const SPECTATE_MS        = 5000;                        // depois de morrer voce continua vendo o jogo ao vivo por tanto tempo, so entao aparece a tela de morte (0 = desliga)
 const POTION_AREA    = 140 * WS;    // pocoes nascem perto do centro (quadrado de +-100)
@@ -722,8 +722,16 @@ function spawnPotion(kind) {
 function countPotions() { const c = { x2: 0, x5: 0, x10: 0, outras: 0 }; for (const f of foods.values()) if (f.isPotion) { const k = potionKindOf(f); if (k) c[k]++; } return c; }
 function refillPotions() {
   const have = countPotions();
-  for (let i = have.x2; i < POTION_X2_COUNT; i++) spawnPotion('x2');
-  for (let i = have.x5 + have.x10 + have.outras; i < POTION_RARE_SLOTS; i++) { const r = Math.random(); spawnPotion(r < POTION_CHANCE_X10 ? 'x10' : r < POTION_CHANCE_X10 + POTION_CHANCE_X5 ? 'x5' : 'outras'); }
+  for (let i = have.x5 + have.x10 + have.outras; i < POTION_RARE_SLOTS; i++) {
+  const r = Math.random();
+
+  if (r < POTION_CHANCE_X10) {
+    spawnPotion('x10');
+  } else if (r < POTION_CHANCE_X10 + POTION_CHANCE_X5) {
+    spawnPotion('x5');
+  } else if (r < 0.50) {
+    spawnPotion('outras');
+  }
 }
 function spawnCluster(count = 1200, total = 500000, cr = 1.0) {
   const cx = (Math.random() * 2 - 1) * WORLD_RADIUS * 0.8, cy = (Math.random() * 2 - 1) * WORLD_RADIUS * 0.8, g = total / count / 50;
