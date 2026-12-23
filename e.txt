@@ -1,0 +1,77 @@
+Violation] 'requestAnimationFrame' handler took <N>ms
+original-game.js:17 Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+Y @ original-game.js:17
+X @ original-game.js:165
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+requestAnimationFrame
+t @ original-game.js:165
+({
+  canvas: document.querySelector("#game")?.getBoundingClientRect(),
+  canvasWidth: document.querySelector("#game")?.width,
+  canvasHeight: document.querySelector("#game")?.height,
+  context: !!document.querySelector("#game")?.getContext("2d"),
+  readyState: document.readyState
+})
+{canvas: DOMRect, canvasWidth: 1280, canvasHeight: 632, context: true, readyState: 'complete'}canvas: DOMRect {x: 0, y: 0, width: 1280, height: 632, top: 0, …}canvasHeight: 632canvasWidth: 1280context: truereadyState: "complete"[[Prototype]]: Object
