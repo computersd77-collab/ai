@@ -1,0 +1,130 @@
+.../0/warmymateio $ cd /sdcard/warmymateio
+grep -niE 'bot|bots|BOT_COUNT|MAX_BOTS|spawnBot|botCount' server.js
+27:const INITIAL_WEIGHT = 130 / 50;  // toda cobra (jogador e bot) nasce com 130 pontos (pontos = peso x 50)
+57:const QUALITY_DEFAULT = 2;     // qualidade inicial: 0 Minima(0.5x) 1 Baixa(0.75x) 2 Media(1x) 3 Alta(1.5x) 4 Nativa. O jogador troca no botao e fica salvo
+88:const SPIN_RAD_PER_SEC = 6.0;  // botao de girar: voltas por segundo = valor / 6.28
+96:// ---- bots ----
+97:const BOTS_ENABLED   = true;  // true = ja comeca com BOT_COUNT bots. false = sem bots (voce adiciona pelo painel). Bots so existem enquanto houver jogador online
+98:const BOT_COUNT      = Math.round(14 * WS * WS);   // quantos bots (pode por mais; o servidor aguenta centenas)
+99:const BOT_MAX_LARGE  = Math.max(1, Math.round(BOT_COUNT / 14));     // no maximo tantas cobras grandes ao mesmo tempo
+100:const BOT_RESPAWN_MS = 2500;
+101:const BOT_SIGHT      = 14;     // distancia em que o bot enxerga doces
+102:const BOT_AVOID      = 5;      // distancia para desviar de corpos
+103:const BOT_SPAWN_RADIUS = 90 * WS;   // bots nascem perto do centro (raio)
+104:const BOT_CLUSTER_CHANCE = 0.6;   // chance de nascer perto de outro bot (formam grupos)
+105:const BOT_CLUSTER_DIST = [15, 45]; // distancia minima/maxima ao nascer perto de outro bot
+106:const BOT_HOME_RADIUS = 130 * WS;   // alem disso eles sao puxados de leve de volta para o meio
+107:// ---- o que o bot solta ao morrer ----
+108:const CORPSE_MULT     = 4;     // quantidade de doces = normal x isso (jogadores e bots)
+111:const BOT_CORPSE_VALUE = 1.5;   // idem para bots
+112:const CORPSE_GLOW_BOOST = 1.25; // brilho um pouco maior nos doces de cadaver (jogadores e bots)
+115:const BOT_SPIN_CHANCE = 0.2;   // chance do bot girar ("farm") ao chegar perto de um doce
+116:const BOT_SPIN_MS    = [5000, 12000];   // quanto tempo ele gira
+117:const BOT_SPIN_RUN_CHANCE = 0.35;       // dessas vezes, quantas giram CORRENDO (so se BOT_HASTE = true)
+118:const BOT_HASTE      = false;  // true = bots usam haste (correm) ao virar/desviar; false = nunca correm
+119:const BOT_HASTE_TURN = 0.5;    // bot acelera (haste) ao virar mais que isso (radianos) ou ao desviar de um corpo
+120:const BOT_HIT_FACTOR = 1.15;   // bot morre ao encostar no seu corpo (1.15 = um pouco mais generoso que o das cobras normais, 0.8)
+125:const MINIMAP_BOTS   = true;   // bots tambem aparecem no minimapa
+126:// ---- painel admin (botao de engrenagem, pede codigo) ----
+128:const ADMIN_BOTS_CODE  = '';   // codigo so para mexer nos bots. Vazio = o mesmo codigo acima libera tambem os bots
+129:const ADMIN_BOT_STEP   = 10;   // quantos bots cada toque em +/- muda
+130:const ADMIN_BOT_MAX    = 300;  // limite de bots
+139:const GATHER_MS      = 2500;   // botao Juntar e morrer: tempo girando correndo para juntar o corpo antes de morrer
+141:const HEADSHOT       = true;   // sua cabeca encosta na cabeca do bot: o bot morre e voce sobrevive
+143:const BOT_TIERS = [            // chance (soma 1) e faixa de pontos de cada tamanho
+148:const BOT_NAMES = ['Minhoca','Verme','Cobrinha','Mingau','Pipoca','Thor','Nina','Lulu','Bob','Zeca','Dudu','Mel','Tico','Fofo','Neo','Luna','Bolt','Rex','Kiwi','Gus','Bia','Leo','Sol','Nico'];
+265:// ---------------- menu "Otimizar" (botao na tela inicial) ----------------
+275:      ['css',    'Animações e sombras da interface', 'Remove transições, sombras e brilhos dos botões e telas.'],
+311:        // botao na tela inicial (mesma linha do "Settings", logo abaixo do Play)
+320:        ov.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;z-index:100002;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center';
+331:        allRow.style.cssText = 'display:flex;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid #444;font-weight:bold;cursor:pointer';
+342:          lb.style.cssText = 'display:flex;align-items:flex-start;gap:10px;padding:9px 14px;border-bottom:1px solid #2e2e3c;cursor:pointer';
+369:        note.style.cssText = 'font-size:12px;opacity:.7;margin-bottom:8px';
+389:// Botao "Girar" (aparece so durante o jogo). Envia [0x82, 1/0] ao servidor e se reativa sozinho ao reconectar.
+392:  // qualidade (resolucao do canvas): botao 'Qualidade' troca e salva no aparelho
+423:    var qb=document.createElement('div');qb.style.cssText=btnCss+'bottom:14px;background:#3b5ea8';
+432:      fb.style.cssText='position:fixed;right:60px;bottom:126px;z-index:99999;width:38px;height:38px;border-radius:50%;background:rgba(0,0,0,.5);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;display:flex;align-items:center;justify-content:center';
+446:      ov.style.cssText='position:fixed;left:6px;bottom:6px;z-index:99999;font:11px monospace;color:#fff;background:rgba(0,0,0,.45);padding:3px 6px;border-radius:6px;pointer-events:none;display:none';
+455:    gb.style.cssText=btnCss+'bottom:70px;background:#6a1b9a';gb.textContent=gdef;
+462:    ab.style.cssText='position:fixed;right:14px;bottom:126px;z-index:99999;width:38px;height:38px;line-height:38px;text-align:center;border-radius:50%;background:rgba(0,0,0,.5);color:#fff;font-size:20px;cursor:pointer;user-select:none;-webkit-user-select:none;display:none;touch-action:manipulation';
+465:    panel.style.cssText='position:fixed;right:14px;bottom:172px;max-height:calc(100vh - 190px);overflow-y:auto;z-index:100001;width:min(86vw,300px);padding:10px;border-radius:12px;background:rgba(20,20,30,.94);color:#fff;font:14px PT Sans,Arial,sans-serif;box-shadow:0 2px 12px rgba(0,0,0,.6);display:none';
+476:    var botBox=document.createElement('div'),plus=mkb('+ ${ADMIN_BOT_STEP} bots','#1565c0'),minus=mkb('- ${ADMIN_BOT_STEP} bots','#8e2424'),st=document.createElement('span');
+479:    botBox.appendChild(plus);botBox.appendChild(minus);botBox.appendChild(st);
+480:    var title=document.createElement('div');title.textContent='Painel';title.style.cssText='font-weight:bold;margin-bottom:6px';
+482:    var bTitle=document.createElement('div');bTitle.textContent='Bola gigante (valor em pontos)';bTitle.style.cssText='font-weight:bold;margin-bottom:4px';
+491:    var aTitle=document.createElement('div');aTitle.textContent='Acoes (escolha e coloque a quantia)';aTitle.style.cssText='font-weight:bold;margin-bottom:4px';
+497:      ['\u2699 Outros',[['vel','Minha velocidade (0.2 a 6, 1=normal)','ex: 2','2'],['imortal','Imortal (1=ligado, 0=desligado)','1 ou 0','1'],['bots','Definir qtd de bots','ex: 50','50'],['matabots','Matar todos os bots','',''],['matatodos','Matar os outros jogadores','','']]]];
+508:    panel.appendChild(title);panel.appendChild(msgBox);panel.appendChild(botBox);panel.appendChild(ballBox);panel.appendChild(actBox);document.body.appendChild(panel);
+509:    var refresh=function(){msgBox.style.display=(adm&1)?'block':'none';botBox.style.display=(adm&2)?'block':'none';ballBox.style.display=(adm&1)?'block':'none';actBox.style.display=(adm&3)?'block':'none'};
+789:  const bot = !!e.isBot;
+791:  const g = e.weight * (bot ? BOT_CORPSE_VALUE : CORPSE_VALUE) / N;
+813:  if (!e.isBot) console.log(`[game] cadaver de ${e.name}: ${N} doces de ~${Math.round(g * 50)} pts (brilho x${glowF.toFixed(2)})`);
+845:    if (codeOk(input, ADMIN_CODE_REAL)) flags |= 1 | (ADMIN_BOTS_CODE ? 0 : 2);
+846:    if (ADMIN_BOTS_CODE && codeOk(input, ADMIN_BOTS_CODE)) flags |= 2;
+850:    } else { adminState.fails = 0; ws._adm = (ws._adm || 0) | flags; console.log(`[admin] desbloqueado (mensagens: ${!!(ws._adm & 1)}, bots: ${!!(ws._adm & 2)})`); }
+863:  if (data[0] === 0xA5 && (ws._adm & 2) && data.length >= 2) {     // bots: delta com sinal
+864:    const d = data.readInt8(1) > 0 ? ADMIN_BOT_STEP : -ADMIN_BOT_STEP;
+865:    botTarget = Math.max(0, Math.min(ADMIN_BOT_MAX, botTarget + d));
+866:    console.log(`[admin] bots alvo: ${botTarget}`); sendText(ws, 0xA2, `Bots: ${botTarget}`);
+928:  else if (act === 'bots') { if (!(ws._adm & 2)) return say('sem permissao para bots.'); botTarget = Math.max(0, Math.min(ADMIN_BOT_MAX, Math.floor(num))); say('bots: ' + botTarget); }
+929:  else if (act === 'matabots') { if (!(ws._adm & 2)) return say('sem permissao para bots.'); let n = 0; for (const b of entities.values()) if (b.isBot && b.alive) { killEntity(b, 'admin'); n++; } say(n + ' bots mortos (viram comida)'); }
+930:  else if (act === 'matatodos') { let n = 0; for (const b of entities.values()) if (!b.isBot && b !== me && b.alive) { killEntity(b, 'admin'); n++; } say(n + ' jogador(es) morto(s)'); }
+939:  if (!e.isBot) console.log(`[game] ${e.name} morreu: ${reason} (score ${score})`);
+944:      if (o === e || o.isBot || !o.alive || !o.ws) continue;
+952:    corpseQueue.push({ at: Date.now() + lag, id: e.id, snap: { isBot: e.isBot, name: e.name, weight: e.weight, gatherPile: e.gatherPile, x: e.x, y: e.y, rope: { x: r.x.slice(0, r.ja), y: r.y.slice(0, r.ja), ja: r.ja, wa: r.wa, ga: r.ga } } });
+953:    if (!e.isBot) console.log(`[game] cadaver de ${e.name} aparece em ${(lag / 1000).toFixed(1)} s (lag)`);
+964:    if (SPECTATE_MS > 0 && !e.isBot && e.ws.readyState === WebSocket.OPEN) {   // continua recebendo o jogo ao vivo (camera parada onde morreu) antes da tela de morte
+1046:function pickBotTier() {
+1047:  let large = 0; for (const o of entities.values()) if (o.isBot && o.botTier === BOT_TIERS.length - 1) large++;
+1048:  const r = Math.random(); let acc = 0, ti = BOT_TIERS.length - 1;
+1049:  for (let i = 0; i < BOT_TIERS.length; i++) { acc += BOT_TIERS[i].chance; if (r < acc) { ti = i; break; } }
+1050:  if (ti === BOT_TIERS.length - 1 && large >= BOT_MAX_LARGE) ti = Math.max(0, ti - 1);
+1053:function spawnBot() {
+1054:  const ti = pickBotTier(), t = BOT_TIERS[ti], pts = t.min + Math.random() * (t.max - t.min);
+1056:  const others = [...entities.values()].filter(o => o.alive && o.isBot);
+1057:  for (let tries = 0; tries < 14; tries++) {                 // nasce perto do meio e, quase sempre, perto de outro bot
+1058:    if (others.length && Math.random() < BOT_CLUSTER_CHANCE) {
+1060:      const d = BOT_CLUSTER_DIST[0] + Math.random() * (BOT_CLUSTER_DIST[1] - BOT_CLUSTER_DIST[0]);
+1063:      const a = Math.random() * Math.PI * 2, r = Math.sqrt(Math.random()) * BOT_SPAWN_RADIUS;
+1070:  const b = makeEntity({ name: BOT_NAMES[Math.floor(Math.random() * BOT_NAMES.length)], skin: Math.floor(Math.random() * 35), wuid: 'bot' });
+1071:  b.isBot = true; b.botTier = ti; b.botNext = 0; b.botTurn = 0;
+1079:function steerBot(b, now) {
+1081:  if (b.spinUntil && now < b.spinUntil) { b.spin = true; b.haste = BOT_HASTE && !!b.spinRun; return; }   // girando: nao dirige
+1085:  if (b.botFood && now - b.botLook < 250 && foods.has(b.botFood.id)) { best = b.botFood; bd = Math.hypot(best.x - b.x, best.y - b.y); if (bd >= BOT_SIGHT) { best = null; bd = Infinity; } }
+1087:    for (const f of foodsNear(b.x, b.y, BOT_SIGHT)) {
+1089:      const d = Math.hypot(f.x - b.x, f.y - b.y); if (d < bd && d < BOT_SIGHT) { bd = d; best = f; }
+1091:    b.botFood = best; b.botLook = now;
+1093:  if (best && bd < 3 && now > (b.botNextSpin || 0)) {          // chegou no doce: As vezes gira para fazer farm
+1094:    b.botNextSpin = now + 5000 + Math.random() * 8000;
+1095:    if (Math.random() < BOT_SPIN_CHANCE) { b.spinUntil = now + BOT_SPIN_MS[0] + Math.random() * (BOT_SPIN_MS[1] - BOT_SPIN_MS[0]); b.spinRun = Math.random() < BOT_SPIN_RUN_CHANCE; b.spin = true; b.haste = BOT_HASTE && b.spinRun; return; }
+1099:    if (now > b.botNext) { b.botNext = now + 600 + Math.random() * 1400; b.botTurn = (Math.random() * 2 - 1) * 0.6; }
+1100:    const a = b.targetAngle + b.botTurn * 0.25; vx = Math.cos(a); vy = Math.sin(a);
+1103:  for (const o of nearEntities(b.x, b.y, BOT_AVOID + 14)) {
+1107:    const lim = BOT_AVOID + wormRadius(o.weight) + wormRadius(b.weight);
+1116:  if (r > BOT_HOME_RADIUS && r <= WORLD_RADIUS * 0.8) { const w = 0.6 * (r - BOT_HOME_RADIUS) / BOT_HOME_RADIUS; vx += -b.x / r * w; vy += -b.y / r * w; }   // volta para o meio
+1120:    if (BOT_HASTE && (Math.abs(dif) > BOT_HASTE_TURN || ax || ay)) b.haste = true;   // haste ao fazer curva fechada ou ao desviar
+1124:let lastBot = 0, lastPrune = 0;
+1125:let botTarget = BOTS_ENABLED ? BOT_COUNT : 0;   // quantos bots devem existir (o painel muda isso)
+1153:  console.log(`[diag] tick medio ${(diag.sum / Math.max(1, diag.ticks)).toFixed(1)}ms, max ${diag.max.toFixed(1)}ms (limite ${TICK_MS}ms), atrasados ${diag.late} | online ${ps.length} (+${[...entities.values()].filter(e => e.isBot).length} bots) | ping/buffer -> ${pl || '-'}`);
+1170:    const lagged = !e.isBot && e.lagUntil > now;               // lagado: fica parado no servidor (na tela dele a minhoca anda sozinha; no fim volta para ca)
+1173:    if (e.isBot) steerBot(e, now);
+1176:    if (e.spin || e.autoSpin || e.gatherUntil) { if (e.autoSpin) e.haste = false; if (e.gatherUntil) e.haste = true; e.angle += SPIN_RAD_PER_SEC * tickSec; }            // botao de girar: ignora o mouse e gira em circulo
+1186:    const fast = !!e.haste;                                   // so corre quando voce (ou o bot) acelera
+1207:      if (HEADSHOT && (e.isBot ? o.ws : (o.isBot && e.ws))) {        // cabeca com cabeca: so o bot morre
+1209:          if (e.isBot) { dead.push([e, 'headshot']); console.log(`[game] HEADSHOT! ${o.name} acertou a cabeca de ${e.name}`); break; }
+1213:      if (headHitsBody(e, opts, (re + wormRadius(o.weight)) * (e.isBot ? BOT_HIT_FACTOR : HIT_FACTOR))) { dead.push([e, 'colisão']); break; }
+1251:      if (e.isBot && food.isPotion) continue;                  // bots nao pegam pocoes
+1271:  for (const e of entities.values()) { if (!e.isBot && e.lagUntil > now) continue;   // lagado: o tempo das pocoes fica pausado
+1282:    let players = 0, bots = 0; for (const o of entities.values()) { if (o.ws) players++; else if (o.isBot && o.alive) bots++; }
+1283:    if (!players) { for (const o of [...entities.values()]) if (o.isBot) { o.alive = false; entities.delete(o.id); } }   // sem jogadores: some com os bots (sem cadaver)
+1284:    else if (bots < botTarget && now - lastBot > (botTarget - bots > 3 ? 250 : BOT_RESPAWN_MS)) { lastBot = now; spawnBot(); }
+1285:    else if (bots > botTarget) {                                // alvo diminuiu: tira bots (sem cadaver)
+1286:      let extra = bots - botTarget;
+1287:      for (const o of [...entities.values()]) { if (extra <= 0) break; if (o.isBot && o.alive) { o.alive = false; pendingDeletes.push(o.id); entities.delete(o.id); extra--; } }
+1360:  const mini = buildMiniMap([...entities.values()].filter(w => w.alive && (w.ws || MINIMAP_BOTS))); for (const me of ps) { if (me.lagUntil > Date.now()) continue; try { me.ws.send(mini); } catch (_) {} }
+1364:  const ranked = [...entities.values()].filter(e => e.alive).sort((a, b) => b.weight - a.weight);   // jogadores + bots
+1392:      if (data.length === 2 && data[0] === 0x83) {          // botao Auto-farm: [0x83, 1=ligado | 0=desligado]
+1400:      if (data.length === 2 && data[0] === 0x84) {          // botao Juntar e morrer: [0x84, 1]
+1418:      if (data.length === 2 && data[0] === 0x82) {          // botao de girar: [0x82, 1=ligado | 0=desligado]
+1447:console.log(`[admin] codigo do painel: ${ADMIN_CODE_REAL}${ADMIN_CODE ? '' : '  (sorteado agora; escreva o seu em ADMIN_CODE para fixar)'}${ADMIN_BOTS_CODE ? ' | codigo dos bots definido' : ''}`);
+/sdcard/warmymateio $
