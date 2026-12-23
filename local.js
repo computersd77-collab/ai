@@ -70,7 +70,8 @@ function showMenu(message='Local server ready · choose a skin and play') {
   window.localServerResetUntil=0;
   active=false;phase='menu';pressing=false;keys.clear();clearTimeout(connectionTimer);hideDeathScreen();
   clearInterval(spectatorSwitchTimer);spectatorSwitchTimer=null;
-  $('spectator-countdown').hidden=true;
+  const spectatorCountdown=$('spectator-countdown');
+  if(spectatorCountdown) spectatorCountdown.hidden=true;
   spectatorTargetId=0;spectatorHandshakeSent=false;window.localSpectatorMode=false;
   socket=null;game[8]();
   window.closeLocalAdmin?.();
@@ -83,7 +84,8 @@ function showMenu(message='Local server ready · choose a skin and play') {
 function leave() {showMenu();}
 function stopSpectator(message='NO ONLINE PLAYERS'){
   active=false;phase='spectator-empty';window.localMotion=null;clearTimeout(connectionTimer);clearInterval(spectatorSwitchTimer);spectatorSwitchTimer=null;
-  $('spectator-countdown').hidden=true;
+  const spectatorCountdown=$('spectator-countdown');
+  if(spectatorCountdown) spectatorCountdown.hidden=true;
   socket=null;game[8]();
   document.body.classList.remove('playing');document.body.classList.add('spectating');
   $('menu').hidden=true;$('result').hidden=true;$('death-ad').hidden=true;$('game').style.display='none';
