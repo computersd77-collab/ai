@@ -80,7 +80,13 @@ function sendWorld(c,snapshot=worldSnapshot()) {
   removedFood.forEach((id) => c.food.delete(id));
   const othersJoined = joined.filter((w) => w.id !== me.id);
   p.count(othersJoined.length);
-  othersJoined.forEach((w) => {p.i16(w.id).u8(w.skin).text(w.name);c.known.add(w.id);});
+  othersJoined.forEach((w) => {
+    p.i16(w.id);
+    if (c.protocol === 2500) p.i16(w.skin);
+    else p.u8(w.skin);
+    p.text(w.name);
+    c.known.add(w.id);
+  });
   p.count(gone.length);
   gone.forEach((id) => {
     p.i16(id);
@@ -351,7 +357,7 @@ wss.on("connection", (ws, request) => {
   let skin = 0;
 
   if (version === 2300) {
-    // Wormate Android 2.3.1
+    // Wormate Android 2.3.1: one-byte skin followed by UTF-16BE name.
     skin = data[3];
 
     if ((data.length - 4) % 2 !== 0 || data.length > 68)
@@ -361,10 +367,10 @@ wss.on("connection", (ws, request) => {
       name += String.fromCharCode(data.readUInt16BE(i));
     }
 
-  } else if (version === 2400) {
-    // Existing Wormate 2017 browser client
+  } else if (version === 2400 || version === 2500) {
+    // 2400 browser and 2500 Android 2.5.1 share the guest-login layout.
     if (data.length < 7 || data[3] !== 0)
-      return ws.close(1002, "Invalid 2017 guest handshake");
+      return ws.close(1002, "Invalid guest handshake");
 
     const length = data[6];
 
@@ -381,13 +387,20 @@ wss.on("connection", (ws, request) => {
     return ws.close(1002, "Unsupported protocol version");
   }
 
+  c.protocol = version;
+
   if (!name.trim()) name = "Wormy";
 
   const w = spawn(name.slice(0, 32), SKIN_IDS.includes(skin) ? skin : 0);
 
   c.id = w.id;
 
-  new Packet(0).i16(w.id).f32(RADIUS).send(ws);
+  const params = new Packet(0).i16(w.id).f32(RADIUS);
+  if (c.protocol === 2500) {
+    // 2.5.1 also reads WORM_WEIGHT_MAX and WORM_WEIGHT_SIGMA.
+    params.f32(RADIUS * 1.02).f32(7000);
+  }
+  params.send(ws);
   sendMinimap(ws);
   sendWorld(c);
   return;
