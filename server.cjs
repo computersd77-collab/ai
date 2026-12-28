@@ -78,7 +78,7 @@ function sendWorld(c,snapshot=worldSnapshot()) {
   p.count(eaten.length);
   eaten.forEach((id) => p.i32(id).i16(world.eaten.get(id)));
   removedFood.forEach((id) => c.food.delete(id));
-  const othersJoined = joined.filter((w) => w.id !== me.id);
+  const othersJoined = joined.filter((w) => c.protocol === 2500 || w.id !== me.id);
   p.count(othersJoined.length);
   othersJoined.forEach((w) => {
     p.i16(w.id);
@@ -133,8 +133,6 @@ function sendWorld(c,snapshot=worldSnapshot()) {
       .u8(Math.min(10, ranking.length));
     ranking.slice(0, 10).forEach((w) => board.i16(w.id).f32(w.mass * 50));
     board.send(c.ws);
-    c.ws.send(JSON.stringify({type:'leaderboard',online:visible.length,rank:ranking.findIndex(w=>w.id===me.id)+1,
-      rows:ranking.slice(0,10).map(w=>({id:w.id,name:w.name,skin:w.skin,score:Math.floor(w.mass*50)}))}));
   }
 }
 function simulationTick(){
